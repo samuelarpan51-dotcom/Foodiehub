@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Restaurants</h2>
+
+<div class="row">
+
+{% for r in restaurants %}
+
+<div class="col-md-4">
+
+<div class="card mb-3">
+
+<div class="card-body">
+
+<h4>{{ r.name }}</h4>
+
+<p><b>Cuisine:</b> {{ r.cuisine }}</p>
+
+<p><b>Address:</b> {{ r.address }}</p>
+
+<a href="/menu/{{ r.id }}" class="btn btn-danger">
+View Menu
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}
